@@ -4,7 +4,8 @@
 [[Boundaries|https://github.com/CICE-Consortium/About-Us/FAQ/#boundaries]]   
 [[Rigid ice|https://github.com/CICE-Consortium/About-Us/FAQ/#rigid-ice]]    
 [[Time to compile|https://github.com/CICE-Consortium/About-Us/FAQ/#time-to-compile]]       
-[[Consortium membership|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-membership]]    
+[[Consortium membership|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-membership]]   
+[[How do I contribute to the consortium? How do I get access to the consortium who do I ask about consortium questions]] 
 
 ### Enthalpy corrections   
 My diagnostics file contains a warning that the initial temperature is too warm. The code recovers, but what is happening here?
