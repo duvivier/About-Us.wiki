@@ -5,9 +5,9 @@
 [[Rigid ice|https://github.com/CICE-Consortium/About-Us/FAQ/#rigid-ice]]    
 [[Time to compile|https://github.com/CICE-Consortium/About-Us/FAQ/#time-to-compile]]       
 [[Consortium membership|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-membership]]   
-[[How do I contribute to the consortium?]] 
-[[How do I get access to the consortium?]]
-[[Who do I ask about consortium questions]] 
+[[How do I contribute to the consortium?|https://github.com/duvivier/CICE/wiki/Resource-Index]] 
+[[How do I get access to the consortium?|https://github.com/duvivier/About-Us/wiki/Contacting-the-Consortium]]
+[[Who do I ask about consortium questions|https://github.com/duvivier/About-Us/wiki/Contacting-the-Consortium]] 
 
 ### Enthalpy corrections   
 My diagnostics file contains a warning that the initial temperature is too warm. The code recovers, but what is happening here?
