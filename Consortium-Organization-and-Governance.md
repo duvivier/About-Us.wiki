@@ -2,6 +2,8 @@ SHOULD WE INCLUDE THE THREE SLIDES AS FIGURES IN THE WIKI??
 
 ## [Three Slides](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/documents/OverviewSlidesDetails.pdf) provide an overview of the Consortium's mission, how it functions within the community, and how it is organized.
 
+Our open-source codes are covered by a standard 3-clause BSD license.  PDFs with our policies on governance, distribution, development practices, and policies are available: https://github.com/CICE-Consortium/About-Us.  Our [Distribution Policy](https://github.com/CICE-Consortium/About-Us/blob/master/DistributionPolicy.pdf) protects intellectual property rights for shared development code before it is released via a public repository.
+
 ### 1. Our mission 
 
 Community collaboration has been critical for development of the CICE model.
