@@ -1,5 +1,5 @@
 ## Topics
-[[How do I contact the Consortium? |https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-contact]]
+[[How do I contact the Consortium?|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-contact]]
 [[How do I contribute to the Consortium?|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-membership]] 
 [[How do I get access to the consortium?|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-membership]]
 [[Enthalpy corrections|https://github.com/CICE-Consortium/About-Us/FAQ/#enthalpy-corrections]]   
