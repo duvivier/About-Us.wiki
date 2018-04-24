@@ -1,3 +1,5 @@
+SHOULD WE INCLUDE THE THREE SLIDES AS FIGURES IN THE WIKI??
+
 ## [Three Slides](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/documents/OverviewSlidesDetails.pdf) provide an overview of the Consortium's mission, how it functions within the community, and how it is organized.
 
 ### 1. Our mission 
