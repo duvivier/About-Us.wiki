@@ -41,3 +41,6 @@ Release info is available from the primary [CICE](https://github.com/CICE-Consor
 [CICE v1 through v5](https://github.com/CICE-Consortium/CICE/wiki/Users,-CICE-v1-through-v5)
 
 *Please send references to your publications using the CICE model to Elizabeth Hunke, eclare at lanl.gov.*  
+
+## More information
+Please see the [Resource Index](https://github.com/duvivier/CICE/wiki/Resource-Index) and pages linked at right for further information.
