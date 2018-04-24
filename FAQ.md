@@ -1,4 +1,5 @@
 ## Topics
+[[Time to compile|https://github.com/CICE-Consortium/About-Us/FAQ/#time-to-compile]]
 [[Contact the Consortium|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-contact]]
 [[Contribute to the Consortium|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-membership]] 
 [[Access to the consortium?|https://github.com/CICE-Consortium/About-Us/FAQ/#Consortium-membership]]
