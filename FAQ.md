@@ -7,7 +7,8 @@
 [[EVP time steps|https://github.com/CICE-Consortium/About-Us/FAQ/#evp-time-steps]]    
 [[Boundaries|https://github.com/CICE-Consortium/About-Us/FAQ/#boundaries]]   
 [[Rigid ice|https://github.com/CICE-Consortium/About-Us/FAQ/#rigid-ice]]    
-[[Time to compile|https://github.com/CICE-Consortium/About-Us/FAQ/#time-to-compile]]        
+[[Time to compile|https://github.com/CICE-Consortium/About-Us/FAQ/#time-to-compile]] 
+[[Rigid ice|https://github.com/CICE-Consortium/About-Us/FAQ/#rigid-ice]]          
 
 ### Consortium contact
 How do I contact the Consortium?
