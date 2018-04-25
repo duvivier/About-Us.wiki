@@ -14,4 +14,4 @@ Please see https://github.com/CICE-Consortium/About-Us/README.md for basic infor
 The column physics portion of the code is 'Icepack'. CICE includes Icepack as a git submodule. Code documentation is included within each code repository, and links to data and additional information and numbered model releases can be found on the wiki pages of each repository.
 
 ## More information
-Please see the [Resource Index](https://github.com/duvivier/CICE/wiki/Resource-Index) and pages linked at right for further information.
+See the [Resource Index](https://github.com/duvivier/About-Us/wiki/Resource-Index) and pages linked at right for further information.
